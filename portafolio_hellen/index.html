@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<!-- Declara que el documento usa HTML5. -->
+<html lang="es">
+<!-- Abre el documento HTML e indica que su idioma principal es español. -->
+<head>
+<!-- Contiene metadatos y recursos que el navegador necesita antes de mostrar la página. -->
+<meta charset="UTF-8">
+<!-- Permite mostrar correctamente tildes, eñes y otros caracteres Unicode. -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Hace que el ancho de la página se adapte al dispositivo y fija la escala inicial. -->
+<title>Hellen Mancilla Alquichire · Portafolio</title>
+<!-- Define el título que aparece en la pestaña del navegador. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<!-- Adelanta la conexión con Google Fonts para reducir el tiempo de carga de las tipografías. -->
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!-- Importa las familias Baloo 2 y Quicksand con los pesos usados por el diseño. -->
+<link rel="stylesheet" href="styles.css">
+<!-- Vincula la hoja de estilos local con esta página. -->
+</head>
+<!-- Cierra la sección de metadatos. -->
+<body>
+<!-- Abre el contenido visible de la página. -->
+<div class="wrap">
+<!-- Agrupa todo el portafolio y limita su ancho mediante CSS. -->
+  <div class="blob b1"></div>
+  <!-- Forma decorativa número uno. -->
+  <div class="blob b2"></div>
+  <!-- Forma decorativa número dos. -->
+  <div class="blob b3"></div>
+  <!-- Forma decorativa número tres. -->
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <!-- Agrupa el enlace de GitHub y el botón de contacto superior. -->
+    <div class="searchbar">buscar: https://github.com/ItsMoon22-06</div>
+    <!-- Muestra visualmente la dirección pública de GitHub. -->
+    <a href="mailto:hellenalquichire0506@gmail.com" class="btn-send" style="display:inline-block;">enviar</a>
+    <!-- Abre el cliente de correo mediante mailto y aplica el estilo del botón. -->
+  </div>
+  <!-- Cierra la barra superior. -->
+
+  <nav class="mini">
+    <!-- Contiene los enlaces internos de navegación. -->
+    <!-- Lleva a la sección de presentación. -->
+    <a href="#sobre-mi">Sobre mí</a>
+    <!-- Lleva a la sección de tecnologías. -->
+    <a href="#tecnologias">Tecnologías</a>
+    <!-- Lleva a la sección del proyecto. -->
+    <a href="#proyectos">Proyectos</a>
+    <!-- Lleva a la sección educativa de CSS. -->
+    <a href="#css">Aprende CSS</a>
+  </nav>
+  <!-- Cierra la navegación. -->
+
+  <!-- HERO -->
+  <section class="hero" id="sobre-mi">
+    <!-- Presenta la información principal del perfil. -->
+    <div class="avatar-card">
+      <!-- Tarjeta que contiene la fotografía principal. -->
+      <div class="avatar">
+        <!-- Marco cuadrado de la imagen del avatar. -->
+        <img src="img1.jpg" alt="Hellen Mancilla" style="width:100%;height:100%;object-fit:cover;border-radius:32px;">
+        <!-- Carga la foto, proporciona texto alternativo y la ajusta al marco. -->
+      </div>
+      <!-- Cierra el marco de la imagen. -->
+    </div>
+    <!-- Cierra la tarjeta del avatar. -->
+    <div class="info-card">
+      <!-- Tarjeta de color que contiene la identidad y la biografía. -->
+      <div class="id-chip">
+        <!-- Agrupa la etiqueta identificadora del perfil. -->
+        <span class="chip-text">Hellen Mancilla</span>
+        <!-- Muestra el nombre corto del perfil. -->
+      </div>
+      <!-- Cierra la etiqueta identificadora. -->
+      <div class="name-row">
+        <!-- Organiza el nombre completo y el nombre de usuario en una fila flexible. -->
+        <h1>Hellen Mancilla Alquichire</h1>
+        <!-- Define el encabezado principal de la página. -->
+        <span class="handle">(itsmoon)</span>
+        <!-- Muestra el alias de la autora. -->
+      </div>
+      <!-- Cierra la fila de identidad. -->
+      <div class="bio-box">
+        <!-- Encierra la descripción profesional en una caja blanca. -->
+        Hellen Mancilla Alquichire, de 20 años, es estudiante de quinto semestre de
+        Ingeniería de Sistemas. Cuenta con certificación de inglés nivel A2 otorgada
+        por la UIS y es Técnica Auxiliar Administrativa del SENA. Actualmente hace
+        parte del equipo de la empresa <strong>Global Motos</strong> y trabaja de forma
+        independiente dictando cursos de <strong>OSHA</strong> para trabajadores en
+        Estados Unidos. Le apasiona la tecnología y está en constante formación en
+        desarrollo de software, siempre dispuesta a construir proyectos relacionados
+        con su carrera.
+      </div>
+      <!-- Cierra la biografía. -->
+    </div>
+    <!-- Cierra la tarjeta de información. -->
+  </section>
+  <!-- Cierra la sección principal. -->
+
+  <div class="tags-row">
+    <!-- Reúne datos breves sobre la formación de la autora. -->
+    <!-- Muestra la carrera estudiada. -->
+    <span class="pill">Ingeniería de Sistemas</span>
+    <!-- Dibuja el separador visual entre etiquetas. -->
+    <span class="pill-link"></span>
+    <!-- Muestra el semestre actual. -->
+    <span class="pill">5° semestre</span>
+    <!-- Dibuja el segundo separador visual. -->
+    <span class="pill-link"></span>
+    <!-- Muestra el nivel de inglés y la institución certificadora. -->
+    <span class="pill">A2 · UIS</span>
+    <!-- Indica las tecnologías usadas para crear el portafolio. -->
+    <span class="credit">(portafolio hecho con HTML &amp; CSS)</span>
+  </div>
+  <!-- Cierra la fila de etiquetas. -->
+
+  <!-- TECNOLOGÍAS -->
+  <section class="panel" id="tecnologias">
+    <!-- Sección de herramientas y lenguajes conocidos. -->
+    <h2>Tecnologías que uso</h2>
+    <!-- Resume el propósito de la cuadrícula tecnológica. -->
+    <p class="sub">Herramientas y lenguajes con los que trabajo día a día</p>
+    <div class="tech-grid">
+      <!-- Organiza las tecnologías en una cuadrícula adaptable. -->
+      <div class="tech-card">
+        <!-- Muestra el icono remoto de GitHub. -->
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub">
+        <!-- Nombra la tecnología representada. -->
+        <span>GitHub</span>
+      </div>
+      <div class="tech-card">
+        <!-- Muestra el icono remoto de Git. -->
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git">
+        <!-- Nombra la tecnología representada. -->
+        <span>Git</span>
+      </div>
+      <div class="tech-card">
+        <!-- Muestra el icono remoto de Java. -->
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java">
+        <!-- Nombra el lenguaje representado. -->
+        <span>Java</span>
+      </div>
+      <div class="tech-card">
+        <!-- Muestra el icono remoto de Python. -->
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python">
+        <!-- Nombra el lenguaje representado. -->
+        <span>Python</span>
+      </div>
+      <div class="tech-card">
+        <!-- Muestra el icono remoto de HTML5. -->
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5">
+        <!-- Nombra la tecnología representada. -->
+        <span>HTML5</span>
+      </div>
+      <div class="tech-card">
+        <!-- Muestra el icono remoto de CSS3. -->
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3">
+        <!-- Nombra la tecnología representada. -->
+        <span>CSS3</span>
+      </div>
+    </div>
+    <!-- Cierra la cuadrícula tecnológica. -->
+  </section>
+  <!-- Cierra la sección de tecnologías. -->
+
+  <!-- PERFIL + PROYECTO -->
+  <section class="split-row" id="proyectos">
+    <!-- Divide el perfil resumido y el proyecto destacado en dos columnas. -->
+    <div class="mini-profile">
+      <!-- Tarjeta con enlaces y roles profesionales. -->
+      <div class="mini-avatar">
+        <!-- Carga la fotografía usada en el perfil reducido. -->
+        <img src="hell.jpg" alt="Hellen Mancilla">
+      </div>
+      <!-- Muestra el nombre de la autora. -->
+      <h3>Hellen Mancilla</h3>
+      <!-- Muestra el nombre de usuario. -->
+      <div class="at">@itsmoon22-06</div>
+      <div class="mini-actions">
+        <!-- Abre el perfil público de GitHub en otra pestaña. -->
+        <a href="https://github.com/ItsMoon22-06" target="_blank" class="follow">seguir</a>
+        <!-- Abre un mensaje nuevo en el cliente de correo. -->
+        <a href="mailto:contacto@hellenmancilla.dev" class="msg">mensaje</a>
+      </div>
+      <div class="roles">
+        <!-- Presenta el empleo actual y su logotipo. -->
+        <div><div class="role-badge"><img src="logo.jpg" alt="Global Motos"></div>trabajo<span>Global Motos</span></div>
+        <!-- Presenta la actividad freelance y su logotipo. -->
+        <div><div class="role-badge"><img src="Osha-30.png" alt="Cursos OSHA"></div>freelance<span>Cursos OSHA</span></div>
+        <!-- Presenta la formación del SENA y su logotipo. -->
+        <div><div class="role-badge"><img src="sena.jpeg" alt="SENA"></div>formación<span>SENA</span></div>
+      </div>
+    </div>
+    <!-- Cierra el perfil resumido. -->
+
+    <div class="project-card">
+      <!-- Tarjeta que describe el proyecto integrador. -->
+      <!-- Identifica visualmente el nivel de importancia del proyecto. -->
+      <span class="label">Proyecto destacado</span>
+      <!-- Define el título del proyecto presentado. -->
+      <h3>Proyecto Integrador</h3>
+      <!-- Explica el proyecto y dirige al repositorio público. -->
+      <p>
+        Uno de los proyectos desarrollados durante mi formación como
+        Ingeniera de Sistemas, disponible públicamente en mi repositorio de GitHub.
+        Puedes revisar el código fuente, la estructura y el trabajo realizado
+        dando clic en el siguiente enlace.
+      </p>
+      <!-- Enlace al código fuente del proyecto en GitHub. -->
+      <a class="repo-link" href="https://github.com/ItsMoon22-06/Proyecto-Integrador.git" target="_blank">
+        <!-- Carga el icono de GitHub para acompañar el enlace. -->
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="">
+        <!-- Texto visible de la acción del repositorio. -->
+        Ver en GitHub · Proyecto-Integrador
+      </a>
+    </div>
+    <!-- Cierra la tarjeta del proyecto. -->
+  </section>
+  <!-- Cierra la fila de perfil y proyecto. -->
+
+  <!-- SECCIÓN EDUCATIVA -->
+  <div class="edu-title" id="css">
+    <!-- Encabezado de la sección educativa. -->
+    <!-- Presenta el título de la guía educativa. -->
+    <h2>Aprende CSS conmigo</h2>
+    <!-- Resume el contenido de la guía. -->
+    <p>Conceptos básicos de HTML y CSS explicados de forma sencilla</p>
+  </div>
+  <!-- Cierra el encabezado educativo. -->
+
+  <section class="panel">
+    <div class="q-block">
+      <!-- Formula la pregunta que introduce la definición de CSS. -->
+      <h3>¿Qué es CSS?</h3>
+      <!-- Explica la función de CSS y su relación con HTML. -->
+      <p>
+        CSS (Cascading Style Sheets, u Hojas de Estilo en Cascada) es el lenguaje
+        que se utiliza para darle estilo y presentación visual a los documentos
+        HTML. Mientras que HTML define la estructura y el contenido de una página
+        (títulos, párrafos, imágenes, listas, etc.), CSS se encarga de definir
+        cómo se ve ese contenido: colores, tipografías, tamaños, espaciados,
+        posiciones y animaciones. Se llama "en cascada" porque los estilos se
+        pueden heredar y sobrescribir siguiendo un orden de prioridad.
+      </p>
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="q-block">
+      <!-- Introduce las razones por las que HTML y CSS son importantes. -->
+      <h3>Importancia de HTML y CSS</h3>
+      <!-- Presenta una explicación general antes de la lista. -->
+      <p>
+        HTML y CSS son la base de toda página web. HTML aporta la estructura y el
+        significado del contenido (es el "esqueleto"), mientras que CSS aporta la
+        apariencia visual (la "piel"). Juntos permiten crear sitios web
+        accesibles, responsivos y agradables de usar. Su importancia radica en que:
+      </p>
+      <!-- Lista las principales ventajas de utilizar HTML y CSS. -->
+      <ul>
+        <!-- Indica la compatibilidad universal de ambos estándares. -->
+        <li>Son estándares universales soportados por todos los navegadores.</li>
+        <!-- Explica la separación entre contenido y presentación. -->
+        <li>Separan el contenido (HTML) de la presentación (CSS), facilitando el mantenimiento.</li>
+        <!-- Explica la adaptación a diferentes dispositivos. -->
+        <li>Permiten crear diseños adaptables a distintos dispositivos (responsive design).</li>
+        <!-- Relaciona estas tecnologías con frameworks posteriores. -->
+        <li>Son la base para aprender frameworks más avanzados como React, Bootstrap o Tailwind.</li>
+        <!-- Señala sus beneficios para la experiencia y accesibilidad. -->
+        <li>Mejoran la experiencia de usuario y la accesibilidad de los sitios web.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="q-block">
+      <!-- Introduce la comparación entre ventajas y desventajas. -->
+      <h3>Ventajas y desventajas de HTML y CSS en la web</h3>
+      <div class="two-col">
+        <div class="adv-box">
+          <!-- Identifica la columna de beneficios. -->
+          <h4>Ventajas</h4>
+          <!-- Enumera beneficios prácticos de HTML y CSS. -->
+          <ul>
+            <li>Fáciles de aprender y de sintaxis clara.</li>
+            <li>Compatibles con todos los navegadores.</li>
+            <li>Permiten separar estructura y estilo.</li>
+            <li>Ligeros y de carga rápida.</li>
+            <li>Gran cantidad de documentación y comunidad de apoyo.</li>
+          </ul>
+        </div>
+        <div class="dis-box">
+          <!-- Identifica la columna de limitaciones. -->
+          <h4>Desventajas</h4>
+          <!-- Enumera las principales limitaciones de estas tecnologías. -->
+          <ul>
+            <li>Por sí solos no permiten crear lógica o interactividad compleja (se necesita JavaScript).</li>
+            <li>Las diferencias entre navegadores pueden causar inconsistencias visuales.</li>
+            <li>CSS puede volverse difícil de mantener en proyectos grandes sin buenas prácticas.</li>
+            <li>No son lenguajes de programación, por lo que su alcance es limitado.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="q-block">
+      <!-- Introduce los ejemplos prácticos de código. -->
+      <h3>Ejemplos sencillos de HTML y CSS</h3>
+      <!-- Describe el primer bloque de ejemplo. -->
+      <p>Un ejemplo básico de estructura HTML con un párrafo y un botón:</p>
+      <!-- Conserva el ejemplo HTML con formato monoespaciado. -->
+      <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+  &lt;body&gt;
+    &lt;h1 id="titulo"&gt;Hola, soy Hellen&lt;/h1&gt;
+    &lt;p class="descripcion"&gt;Estudiante de Ingeniería de Sistemas&lt;/p&gt;
+    &lt;button class="boton"&gt;Contactar&lt;/button&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+      <!-- Describe el segundo bloque de ejemplo. -->
+      <p>Y su respectivo estilo en CSS:</p>
+      <!-- Conserva el ejemplo CSS con formato monoespaciado. -->
+      <pre><code>#titulo {
+  color: #e8637a;
+  font-size: 2rem;
+}
+
+.descripcion {
+  color: #4a3636;
+  font-weight: 600;
+}
+
+.boton {
+  background-color: #aeab3b;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 999px;
+  border: none;
+}</code></pre>
+
+      <!-- Introduce las distintas formas de seleccionar elementos con CSS. -->
+      <h3 style="margin-top:26px;">Tipos de selectores en CSS</h3>
+      <div class="selector-grid">
+        <div class="selector-item">
+          <!-- Etiqueta y explica el selector universal. -->
+          <span class="tag">Universal</span>
+          <p>Selecciona todos los elementos de la página.</p>
+          <code>* { margin: 0; }</code>
+        </div>
+        <div class="selector-item">
+          <!-- Etiqueta y explica el selector por tipo de elemento. -->
+          <span class="tag">Tipo / Elemento</span>
+          <p>Selecciona todos los elementos de una etiqueta.</p>
+          <code>p { color: gray; }</code>
+        </div>
+        <div class="selector-item">
+          <!-- Etiqueta y explica el selector de clase. -->
+          <span class="tag">Clase</span>
+          <p>Selecciona elementos con una clase específica (reutilizable).</p>
+          <code>.descripcion { font-size: 14px; }</code>
+        </div>
+        <div class="selector-item">
+          <!-- Etiqueta y explica el selector de identificador. -->
+          <span class="tag">ID</span>
+          <p>Selecciona un único elemento con ese identificador.</p>
+          <code>#titulo { color: red; }</code>
+        </div>
+        <div class="selector-item">
+          <!-- Etiqueta y explica el selector de atributo. -->
+          <span class="tag">Atributo</span>
+          <p>Selecciona elementos según un atributo específico.</p>
+          <code>input[type="text"] { border: 1px solid; }</code>
+        </div>
+        <div class="selector-item">
+          <!-- Etiqueta y explica el selector de pseudo-clase. -->
+          <span class="tag">Pseudo-clase</span>
+          <p>Aplica estilos según el estado de un elemento.</p>
+          <code>.boton:hover { opacity: 0.8; }</code>
+        </div>
+        <div class="selector-item">
+          <!-- Etiqueta y explica el selector de pseudo-elemento. -->
+          <span class="tag">Pseudo-elemento</span>
+          <p>Aplica estilos a una parte específica de un elemento.</p>
+          <code>p::first-line { font-weight: bold; }</code>
+        </div>
+        <div class="selector-item">
+          <!-- Etiqueta y explica el selector descendiente. -->
+          <span class="tag">Descendiente</span>
+          <p>Selecciona elementos dentro de otro elemento.</p>
+          <code>nav a { text-decoration: none; }</code>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="q-block">
+      <!-- Introduce las tablas de referencia de propiedades CSS. -->
+      <h3>Tabla de propiedades más importantes de CSS</h3>
+      <!-- Agrupa propiedades relacionadas con texto y color. -->
+      <table>
+        <!-- Nombra el tema de la primera tabla. -->
+        <caption>Propiedades de texto y color</caption>
+        <!-- Contiene la fila de encabezados de la tabla. -->
+        <thead>
+          <!-- Define los nombres de las tres columnas. -->
+          <tr><th>Propiedad</th><th>¿Qué hace?</th><th>Ejemplo</th></tr>
+        </thead>
+        <!-- Contiene las filas de datos de texto y color. -->
+        <tbody>
+          <tr><td>color</td><td>Define el color del texto</td><td>color: #4a3636;</td></tr>
+          <tr><td>background-color</td><td>Define el color de fondo de un elemento</td><td>background-color: #fbe1e6;</td></tr>
+          <tr><td>font-size</td><td>Define el tamaño de la letra</td><td>font-size: 18px;</td></tr>
+          <tr><td>font-family</td><td>Define la tipografía del texto</td><td>font-family: 'Quicksand', sans-serif;</td></tr>
+          <tr><td>font-weight</td><td>Define el grosor de la letra</td><td>font-weight: 700;</td></tr>
+          <tr><td>text-align</td><td>Alinea el texto dentro de su contenedor</td><td>text-align: center;</td></tr>
+        </tbody>
+      </table>
+
+      <!-- Agrupa propiedades relacionadas con espaciado y estructura. -->
+      <table>
+        <!-- Nombra el tema de la segunda tabla. -->
+        <caption>Propiedades de espaciado y estructura</caption>
+        <thead>
+          <!-- Define los nombres de las columnas. -->
+          <tr><th>Propiedad</th><th>¿Qué hace?</th><th>Ejemplo</th></tr>
+        </thead>
+        <!-- Contiene las filas de datos de espaciado y estructura. -->
+        <tbody>
+          <tr><td>margin</td><td>Espacio exterior alrededor del elemento</td><td>margin: 20px;</td></tr>
+          <tr><td>padding</td><td>Espacio interior entre el contenido y el borde</td><td>padding: 10px 20px;</td></tr>
+          <tr><td>border</td><td>Dibuja un borde alrededor del elemento</td><td>border: 2px solid #e8637a;</td></tr>
+          <tr><td>border-radius</td><td>Redondea las esquinas de un elemento</td><td>border-radius: 20px;</td></tr>
+          <tr><td>width / height</td><td>Define el ancho y alto de un elemento</td><td>width: 300px;</td></tr>
+          <tr><td>box-shadow</td><td>Agrega una sombra al elemento</td><td>box-shadow: 0 4px 10px rgba(0,0,0,.2);</td></tr>
+        </tbody>
+      </table>
+
+      <!-- Agrupa propiedades relacionadas con posición y layout. -->
+      <table>
+        <!-- Nombra el tema de la tercera tabla. -->
+        <caption>Propiedades de posición y diseño (layout)</caption>
+        <thead>
+          <!-- Define los nombres de las columnas. -->
+          <tr><th>Propiedad</th><th>¿Qué hace?</th><th>Ejemplo</th></tr>
+        </thead>
+        <!-- Contiene las filas de datos de posición y diseño. -->
+        <tbody>
+          <tr><td>display</td><td>Define cómo se comporta un elemento en el flujo (bloque, en línea, flex, grid)</td><td>display: flex;</td></tr>
+          <tr><td>position</td><td>Define el tipo de posicionamiento del elemento</td><td>position: absolute;</td></tr>
+          <tr><td>flex-direction</td><td>Define la dirección de los elementos en un contenedor flex</td><td>flex-direction: row;</td></tr>
+          <tr><td>grid-template-columns</td><td>Define las columnas de un contenedor grid</td><td>grid-template-columns: 1fr 1fr;</td></tr>
+          <tr><td>gap</td><td>Define el espacio entre elementos de un flex o grid</td><td>gap: 16px;</td></tr>
+          <tr><td>transition</td><td>Anima el cambio de una propiedad de forma suave</td><td>transition: all .2s ease;</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <footer>
+    <!-- Muestra la autoría y las tecnologías utilizadas. -->
+    Hecho con <strong>HTML</strong> &amp; <strong>CSS</strong> por Hellen Mancilla Alquichire · 2026
+  </footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,528 @@
+/* Define variables globales reutilizables para colores y medidas del diseño. */
+:root{
+    /* Color de fondo principal de la página. */
+    --pink-bg: #fbe1e6;
+    /* Variante clara del fondo para tarjetas secundarias. */
+    --pink-bg-soft: #fdeef1;
+    /* Color coral principal para acciones y encabezados. */
+    --coral: #e8637a;
+    /* Versión más oscura del coral para mejorar el contraste. */
+    --coral-dark: #d94b64;
+    /* Color verde oliva usado como color de acento. */
+    --olive: #aeab3b;
+    /* Versión oscura del verde oliva. */
+    --olive-dark: #969430;
+    /* Color crema disponible para fondos claros. */
+    --cream: #fffdf8;
+    /* Color principal del texto. */
+    --ink: #4a3636;
+    /* Color secundario del texto. */
+    --ink-soft: #7a6262;
+    /* Color blanco general. */
+    --white: #ffffff;
+    /* Radio grande para esquinas muy redondeadas. */
+    --radius-xl: 40px;
+    /* Radio mediano-grande para tarjetas. */
+    --radius-lg: 28px;
+    /* Radio mediano para componentes pequeños. */
+    --radius-md: 18px;
+}
+
+/* Hace que el ancho incluya el padding y elimina márgenes y rellenos predeterminados. */
+*{box-sizing:border-box; margin:0; padding:0;}
+
+/* Define la apariencia y el comportamiento general del documento. */
+body{
+    /* Usa Quicksand como tipografía principal. */
+    font-family: 'Quicksand', sans-serif;
+    /* Aplica el color de fondo de la página. */
+    background: var(--pink-bg);
+    /* Aplica el color base del texto. */
+    color: var(--ink);
+    /* Establece la altura de línea para facilitar la lectura. */
+    line-height: 1.6;
+    /* Evita el desplazamiento horizontal causado por elementos decorativos. */
+    overflow-x: hidden;
+}
+
+/* Usa la tipografía de títulos y su color base en todos los encabezados. */
+h1,h2,h3,h4{ font-family:'Baloo 2', cursive; color: var(--ink); }
+
+/* Hace que los enlaces hereden el color y elimina el subrayado. */
+a{ color: inherit; text-decoration:none; }
+
+/* Impide que las imágenes superen a su contenedor y elimina espacios inline. */
+img{ max-width:100%; display:block; }
+
+/* Centra el contenido y limita su ancho máximo. */
+.wrap{
+    /* Impide que el contenedor supere 1180 píxeles. */
+    max-width: 1180px;
+    /* Centra horizontalmente el contenedor. */
+    margin: 0 auto;
+    /* Añade espacio interior superior, lateral e inferior. */
+    padding: 28px 24px 90px;
+    /* Permite posicionar decoraciones respecto a este contenedor. */
+    position: relative;
+}
+
+  /* decorative blobs */
+  .blob{
+    /* Retira la figura del flujo normal y permite ubicarla libremente. */
+    position:absolute;
+    /* Convierte el cuadrado de la figura en un círculo. */
+    border-radius:50%;
+    /* Coloca las figuras detrás del contenido. */
+    z-index:0;
+    /* Hace las figuras parcialmente transparentes. */
+    opacity:.55;
+  }
+  /* Define el tamaño, color y posición de la primera figura decorativa. */
+  .blob.b1{ width:260px; height:260px; background:var(--olive); top:-90px; right:-90px; }
+  /* Define el tamaño, color, transparencia y posición de la segunda figura. */
+  .blob.b2{ width:180px; height:180px; background:var(--coral); opacity:.18; bottom:60px; left:-80px; }
+  /* Define el tamaño, color, transparencia y posición de la tercera figura. */
+  .blob.b3{ width:120px; height:120px; background:var(--olive); opacity:.35; bottom:-30px; right:8%; }
+
+  /* ---------- NAV / SEARCH BAR ---------- */
+  .topbar{
+    /* Organiza los elementos de la barra en una fila flexible. */
+    display:flex; justify-content:flex-end; gap:14px; flex-wrap:wrap;
+    /* Separa la barra del contenido siguiente y la mantiene sobre las figuras. */
+    margin-bottom: 26px; position:relative; z-index:2;
+  }
+  .searchbar{
+    /* Pinta la etiqueta de GitHub con el color coral. */
+    background: var(--coral);
+    /* Usa texto blanco para contrastar con el fondo coral. */
+    color:#fff;
+    /* Define el espacio interior vertical y horizontal. */
+    padding: 12px 26px;
+    /* Forma una cápsula completamente redondeada. */
+    border-radius: 999px;
+    /* Resalta visualmente el texto. */
+    font-weight:600;
+    /* Establece un tamaño de texto ligeramente reducido. */
+    font-size:.92rem;
+    /* Añade sombra coloreada debajo de la etiqueta. */
+    box-shadow: 0 6px 16px rgba(232,99,122,.35);
+  }
+  .btn-send{
+    /* Aplica el color de acción verde oliva. */
+    background: var(--olive);
+    /* Mantiene legible el texto del botón. */
+    color:#fff;
+    /* Añade espacio interior al enlace de contacto. */
+    padding: 12px 26px;
+    /* Redondea el enlace como una cápsula. */
+    border-radius: 999px;
+    /* Destaca el texto de la acción. */
+    font-weight:700;
+    /* Usa un tamaño de letra compacto. */
+    font-size:.92rem;
+    /* Elimina cualquier borde heredado. */
+    border:none;
+    /* Muestra el cursor de acción al pasar sobre el enlace. */
+    cursor:pointer;
+    /* Añade una sombra coherente con el color del botón. */
+    box-shadow: 0 6px 16px rgba(174,171,59,.35);
+    /* Anima suavemente los cambios de transformación. */
+    transition: transform .15s ease;
+  }
+  /* Eleva ligeramente el botón cuando el cursor pasa sobre él. */
+  .btn-send:hover{ transform: translateY(-2px); }
+
+  nav.mini{
+    /* Distribuye los enlaces de navegación en una fila flexible. */
+    display:flex; gap:18px; justify-content:center; flex-wrap:wrap;
+    /* Ajusta la separación vertical de la navegación. */
+    margin: -6px 0 30px;
+    /* Permite colocar la navegación por encima de las figuras. */
+    position:relative; z-index:2;
+  }
+  nav.mini a{
+    /* Destaca los enlaces y reduce su tamaño. */
+    font-weight:700; font-size:.85rem; color: var(--coral-dark);
+    /* Añade espacio y reserva un borde para el estado hover. */
+    padding: 6px 4px; border-bottom: 2px solid transparent;
+    /* Suaviza la aparición del borde inferior. */
+    transition: border-color .2s ease;
+  }
+  /* Muestra un borde inferior al pasar sobre un enlace. */
+  nav.mini a:hover{ border-color: var(--coral-dark); }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    /* Divide el encabezado en una columna para la imagen y otra para la información. */
+    display:grid;
+    /* Reserva 340 píxeles para el avatar y el resto para la información. */
+    grid-template-columns: 340px 1fr;
+    /* Mantiene las dos partes unidas. */
+    gap: 0;
+    /* Crea un contexto para la posición y el nivel visual del héroe. */
+    position: relative;
+    z-index:1;
+    /* Separa el héroe de las etiquetas inferiores. */
+    margin-bottom: 22px;
+  }
+
+  .avatar-card{
+    /* Da fondo blanco al área de la fotografía. */
+    background: var(--white);
+    /* Redondea solo el lado izquierdo de la tarjeta. */
+    border-radius: var(--radius-xl) 0 0 var(--radius-xl);
+    /* Separa la imagen de los bordes. */
+    padding: 22px;
+    /* Centra el avatar vertical y horizontalmente. */
+    display:flex; align-items:center; justify-content:center;
+    /* Añade profundidad con una sombra suave. */
+    box-shadow: 0 10px 30px rgba(74,54,54,.08);
+  }
+
+  .avatar{
+    /* Hace que el avatar ocupe todo el ancho disponible. */
+    width: 100%;
+    /* Mantiene el contenedor cuadrado. */
+    aspect-ratio: 1/1;
+    /* Redondea sus esquinas. */
+    border-radius: 32px;
+    /* Crea el degradado de fondo del avatar. */
+    background: linear-gradient(160deg, var(--olive) 0%, #c7c45f 55%, var(--coral) 130%);
+    /* Centra posibles contenidos internos. */
+    display:flex; align-items:center; justify-content:center;
+    /* Sirve de referencia para el pseudo-elemento decorativo. */
+    position: relative;
+    /* Recorta la imagen y los adornos dentro de las esquinas. */
+    overflow:hidden;
+  }
+  /* Configura un texto de iniciales si el avatar lo contiene. */
+  .avatar span{
+    font-family:'Baloo 2', cursive;
+    font-size: 5rem;
+    color:#fff;
+    font-weight:800;
+    text-shadow: 0 4px 10px rgba(0,0,0,.15);
+  }
+  /* Añade el símbolo de código como decoración del avatar. */
+  .avatar::after{
+    content:"</>";
+    position:absolute; bottom:14px; right:18px;
+    font-family:'Baloo 2', cursive;
+    font-size:1.4rem; color:rgba(255,255,255,.85);
+    background: rgba(0,0,0,.15);
+    padding: 4px 10px; border-radius: 10px;
+  }
+
+  .info-card{
+    /* Usa el coral como fondo del bloque informativo. */
+    background: var(--coral);
+    /* Redondea solo el lado derecho para unirlo con el avatar. */
+    border-radius: 0 var(--radius-xl) var(--radius-xl) 0;
+    /* Define el color heredado del texto de la tarjeta. */
+    color:#fff;
+    /* Añade espacio interior alrededor de la información. */
+    padding: 34px 40px;
+    /* Permite ubicar elementos decorativos internos. */
+    position:relative;
+  }
+
+  .id-chip{
+    /* Organiza la identificación en una fila alineada. */
+    display:flex; align-items:center; gap:6px;
+    /* Separa la identificación del nombre. */
+    margin-bottom: 10px;
+  }
+  .id-chip .dot{
+    width:34px; height:34px; border-radius:50%;
+    background: var(--olive);
+    display:flex; align-items:center; justify-content:center;
+    font-weight:800; font-family:'Baloo 2',cursive; font-size:.95rem;
+    border: 3px solid #fff;
+  }
+  .id-chip .dot.small{ width:24px; height:24px; font-size:.75rem; margin-left:-14px;}
+
+  .name-row{
+    /* Alinea el nombre y el alias y permite que se adapten. */
+    display:flex; align-items:baseline; gap:14px; flex-wrap:wrap;
+    /* Separa el encabezado de la biografía. */
+    margin-bottom: 14px;
+  }
+  .name-row h1{ color:#fff; font-size:2.3rem; }
+  .name-row .handle{
+    font-style: italic; font-weight:600; color: var(--olive);
+    background:#fff; padding:2px 12px; border-radius:999px; font-size:.85rem;
+  }
+
+  .bio-box{
+    /* Contrasta la biografía con un fondo blanco. */
+    background: var(--white);
+    /* Restablece el color oscuro para facilitar la lectura. */
+    color: var(--ink);
+    /* Redondea la caja de biografía. */
+    border-radius: var(--radius-lg);
+    /* Añade espacio interior al texto. */
+    padding: 22px 26px;
+    /* Da énfasis al contenido descriptivo. */
+    font-weight:600;
+    /* Define el tamaño del texto de la biografía. */
+    font-size: .96rem;
+  }
+
+  .tags-row{
+    /* Distribuye las etiquetas y permite saltos de línea. */
+    display:flex; gap:14px; align-items:center; margin: 20px 0 6px 20px;
+    flex-wrap: wrap; position:relative; z-index:1;
+  }
+  .pill{
+    /* Da apariencia de cápsula a cada dato resumido. */
+    background: var(--white);
+    padding: 9px 22px;
+    border-radius: 999px;
+    font-weight:700;
+    color: var(--ink);
+    box-shadow: 0 6px 16px rgba(74,54,54,.08);
+    font-size:.88rem;
+  }
+  .pill-link{ width:26px; height:2px; background: var(--olive); }
+  /* Estiliza el crédito secundario de la fila de etiquetas. */
+  .credit{ font-style: italic; color: var(--ink-soft); font-size:.8rem; margin-left:10px; }
+
+  /* ---------- SECTION SHELL ---------- */
+  .panel{
+    /* Define la tarjeta blanca que contiene cada bloque educativo. */
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    padding: 34px 38px;
+    margin: 34px 0;
+    position: relative;
+    z-index:1;
+    box-shadow: 0 10px 30px rgba(74,54,54,.06);
+  }
+  .panel h2{
+    /* Da tamaño y color a los títulos de los paneles. */
+    font-size: 1.6rem;
+    color: var(--coral-dark);
+    margin-bottom: 6px;
+  }
+  .panel .sub{ color: var(--ink-soft); font-weight:600; margin-bottom: 22px; font-size:.92rem;}
+
+  /* ---------- TECH GRID ---------- */
+  .tech-grid{
+    /* Crea una cuadrícula que ajusta automáticamente el número de columnas. */
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(110px,1fr));
+    gap: 18px;
+  }
+  .tech-card{
+    /* Pinta y espacia cada tecnología individual. */
+    background: var(--pink-bg-soft);
+    border-radius: var(--radius-md);
+    padding: 20px 12px;
+    text-align:center;
+    transition: transform .18s ease, background .18s ease;
+  }
+  .tech-card:hover{ transform: translateY(-4px); background: #fbdfe6; }
+  /* Define tamaño y separación de los iconos tecnológicos. */
+  .tech-card img{ width:46px; height:46px; margin: 0 auto 10px; }
+  .tech-card span{ font-weight:700; font-size:.85rem; color: var(--ink); }
+
+  /* ---------- PROFILE + PROJECT ROW ---------- */
+  .split-row{
+    /* Presenta el perfil y el proyecto en columnas. */
+    display:grid;
+    grid-template-columns: 300px 1fr;
+    gap: 22px;
+    align-items: stretch;
+  }
+
+  .mini-profile{
+    /* Diseña la tarjeta del perfil resumido. */
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    padding: 26px 22px;
+    text-align:center;
+    box-shadow: 0 10px 30px rgba(74,54,54,.06);
+  }
+  .mini-profile .mini-avatar{
+    /* Crea un avatar circular con borde y fondo degradado. */
+    width: 82px; height:82px; border-radius:50%;
+    background: linear-gradient(160deg, var(--coral), var(--olive));
+    display:flex; align-items:center; justify-content:center;
+    margin: 0 auto 12px;
+    border: 4px solid var(--olive);
+    overflow:hidden;
+  }
+  .mini-profile .mini-avatar img{ width:100%; height:100%; object-fit:cover; }
+  .mini-profile h3{ color: var(--coral-dark); font-size:1.15rem; }
+  .mini-profile .at{ color: var(--ink-soft); font-size:.85rem; margin-bottom:14px; }
+  .mini-actions{ display:flex; gap:8px; justify-content:center; margin-bottom:18px; }
+  /* Da formato común a los enlaces de acción del perfil. */
+  .mini-actions a{
+    font-size:.78rem; font-weight:700; padding:7px 16px; border-radius:999px;
+  }
+  .mini-actions .follow{ background: var(--olive); color:#fff; }
+  .mini-actions .msg{ background: var(--pink-bg-soft); color: var(--coral-dark); }
+
+  .roles{ display:flex; justify-content:space-around; font-size:.72rem; font-weight:700; color: var(--ink-soft); }
+  /* Coloca el nombre de cada organización debajo de su etiqueta. */
+  .roles div span{ display:block; color: var(--ink); margin-top:4px; }
+  .role-badge{
+    /* Construye el círculo que contiene cada logotipo. */
+    width:44px; height:44px; border-radius:50%; margin: 0 auto 4px;
+    background: var(--pink-bg-soft);
+    display:flex; align-items:center; justify-content:center;
+    border: 2px solid var(--coral);
+    overflow:hidden;
+  }
+  .role-badge img{ width:100%; height:100%; object-fit:cover; }
+
+  .project-card{
+    /* Define el aspecto y la distribución interna del proyecto destacado. */
+    background: var(--pink-bg-soft);
+    border-radius: var(--radius-lg);
+    padding: 26px;
+    display:flex; flex-direction:column; gap:16px;
+    justify-content:center;
+  }
+  .project-card .label{ font-weight:800; color: var(--coral-dark); font-size:.8rem; letter-spacing:.03em; text-transform:uppercase;}
+  .project-card h3{ font-size:1.3rem; }
+  .project-card p{ color: var(--ink-soft); font-size:.92rem; }
+  .repo-link{
+    /* Convierte el enlace del repositorio en una acción destacada. */
+    display:inline-flex; align-items:center; gap:10px;
+    background: var(--olive); color:#fff; font-weight:700;
+    padding: 12px 20px; border-radius: 999px; width:fit-content;
+    box-shadow: 0 6px 16px rgba(174,171,59,.3);
+    transition: transform .15s ease;
+    font-size:.9rem;
+  }
+  .repo-link:hover{ transform: translateY(-2px); }
+  .repo-link img{ width:20px; height:20px; filter: invert(1); }
+
+  /* ---------- EDUCATIONAL SECTION ---------- */
+  .edu-title{
+    /* Centra y separa el encabezado de la sección educativa. */
+    text-align:center;
+    margin: 60px 0 10px;
+    position:relative; z-index:1;
+  }
+  .edu-title h2{ font-size:2rem; color: var(--coral-dark); }
+  .edu-title p{ color: var(--ink-soft); font-weight:600; }
+
+  .q-block{ margin-bottom: 10px; }
+  /* Da formato a los títulos de cada explicación. */
+  .q-block h3{
+    color: var(--olive-dark);
+    font-size: 1.15rem;
+    margin-bottom: 10px;
+    display:flex; align-items:center; gap:10px;
+  }
+  .q-block h3::before{
+    /* Genera el punto coral que acompaña a cada título. */
+    content:"";
+    width:10px; height:10px; border-radius:50%;
+    background: var(--coral);
+    display:inline-block;
+  }
+  .q-block p, .q-block li{ font-size:.95rem; color: var(--ink); }
+  .q-block ul{ margin-left: 20px; margin-top:8px; }
+
+  .two-col{
+    /* Divide ventajas y desventajas en dos columnas. */
+    display:grid; grid-template-columns: 1fr 1fr; gap:20px; margin-top:14px;
+  }
+  .adv-box, .dis-box{
+    /* Comparte forma y espaciado entre las cajas comparativas. */
+    border-radius: var(--radius-md);
+    padding: 18px 20px;
+  }
+  .adv-box{ background: #eef3d8; }
+  .dis-box{ background: #fbe3e7; }
+  .adv-box h4, .dis-box h4{ font-family:'Baloo 2',cursive; margin-bottom:8px; }
+  .adv-box h4{ color: var(--olive-dark); }
+  .dis-box h4{ color: var(--coral-dark); }
+
+  pre{
+    /* Presenta los ejemplos de código con fondo oscuro y desplazamiento horizontal. */
+    background: #3a2e2e;
+    color: #f6e9c9;
+    padding: 18px 20px;
+    border-radius: var(--radius-md);
+    overflow-x:auto;
+    font-size: .82rem;
+    margin: 12px 0;
+    line-height:1.5;
+  }
+  code{ font-family: 'Courier New', monospace; }
+  /* Usa una cuadrícula adaptable para los tipos de selectores. */
+
+  .selector-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+    gap: 14px;
+    margin-top: 16px;
+  }
+  .selector-item{
+    /* Estiliza cada explicación individual de selector. */
+    background: var(--pink-bg-soft);
+    border-radius: var(--radius-md);
+    padding: 16px 18px;
+  }
+  .selector-item .tag{
+    /* Convierte el nombre del selector en una etiqueta visual. */
+    display:inline-block; background: var(--coral); color:#fff;
+    font-weight:700; font-size:.75rem; padding:3px 10px; border-radius:999px;
+    margin-bottom: 8px;
+  }
+  .selector-item code{ display:block; background:#fff; padding:8px 10px; border-radius:8px; margin: 6px 0; font-size:.8rem; }
+
+  table{
+    /* Hace que cada tabla ocupe todo el ancho disponible. */
+    width:100%;
+    border-collapse: collapse;
+    margin-top: 16px;
+    font-size:.88rem;
+  }
+  table caption{ text-align:left; font-weight:700; color: var(--coral-dark); margin-bottom:10px; }
+  /* Alinea y separa las celdas de las tablas. */
+  th, td{
+    text-align:left;
+    padding: 12px 14px;
+    border-bottom: 1px solid #f1dde1;
+  }
+  th{
+    /* Resalta visualmente la fila de encabezados. */
+    background: var(--coral);
+    color:#fff;
+    font-family:'Baloo 2',cursive;
+    font-weight:600;
+  }
+  tr:nth-child(even) td{ background: var(--pink-bg-soft); }
+  /* Cambia el fondo de una fila cuando el cursor pasa sobre ella. */
+  tr:hover td{ background: #fbdfe6; }
+
+  footer{
+    /* Centra y suaviza el texto final del portafolio. */
+    text-align:center;
+    margin-top: 40px;
+    color: var(--ink-soft);
+    font-size:.85rem;
+    position:relative; z-index:1;
+  }
+  footer strong{ color: var(--coral-dark); }
+
+  /* Reorganiza las columnas para pantallas estrechas. */
+  @media (max-width: 820px){
+    /* Apila la imagen y la información del héroe. */
+    .hero{ grid-template-columns: 1fr; }
+    /* Redondea la parte superior del avatar en móvil. */
+    .avatar-card{ border-radius: var(--radius-xl) var(--radius-xl) 0 0; }
+    /* Redondea la parte inferior de la información en móvil. */
+    .info-card{ border-radius: 0 0 var(--radius-xl) var(--radius-xl); }
+    /* Apila el perfil y el proyecto. */
+    .split-row{ grid-template-columns: 1fr; }
+    /* Apila las cajas de ventajas y desventajas. */
+    .two-col{ grid-template-columns: 1fr; }
+    /* Reduce el relleno de los paneles en pantallas pequeñas. */
+    .panel{ padding: 26px 20px; }
+  }
